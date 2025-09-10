@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Jharkhand Tourism</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #1173d4;
+        --secondary-color: #283039;
+        --background-color: #111418;
+        --text-primary: #ffffff;
+        --text-secondary: #9dabb9;
+        --border-color: #283039;
+      }
+      body {
+        font-family: "Public Sans", sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="bg-[var(--background-color)] text-[var(--text-primary)]">
+<div class="flex min-h-screen flex-col">
+<header class="sticky top-0 z-50 w-full border-b border-solid border-[var(--border-color)] bg-[var(--background-color)]/80 backdrop-blur-sm">
+<div class="container mx-auto flex items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-[var(--primary-color)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-xl font-bold">Jharkhand Tourism</h1>
+</div>
+<nav class="hidden items-center gap-6 lg:flex">
+<a class="text-sm font-medium hover:text-[var(--primary-color)]" href="#">Home</a>
+<a class="text-sm font-medium text-[var(--primary-color)]" href="#">Destinations</a>
+<a class="text-sm font-medium hover:text-[var(--primary-color)]" href="#">Experiences</a>
+<a class="text-sm font-medium hover:text-[var(--primary-color)]" href="#">Plan Your Trip</a>
+<a class="text-sm font-medium hover:text-[var(--primary-color)]" href="#">About Us</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden rounded-md bg-[var(--secondary-color)] p-2 text-[var(--text-primary)] hover:bg-opacity-80 sm:block">
+<span class="material-symbols-outlined text-base"> language </span>
+</button>
+<button class="block rounded-md bg-[var(--secondary-color)] p-2 text-[var(--text-primary)] hover:bg-opacity-80 lg:hidden">
+<span class="material-symbols-outlined text-base"> menu </span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5mC-zheTkBRon1TE0Up3EQF-4jQhO6WbZKiYxJJHcZb6Ihl-7lp0wu19W5vy81wIehyGyyvuDmgziei3QX8Lis267jHcG8oWKyEL976HXMaEidiVb6WD158BkuniTx9Srku8gajk3EZ9bQ_sRylPAzYZgpWG5LktwEQtocHawUSCEZYbGFqY_ryUCoM9xoPL2Yz_cumSYfBq4DhB1PlBV8AW3oui-6A-WuSJaNfN6-DsKLSDgMrfMR7Ug-P1uA8PHesYF2uHlWLnV");'></div>
+</div>
+</div>
+</header>
+<main class="container mx-auto flex-grow px-4 py-8 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-5xl">
+<div class="mb-10 text-center">
+<h2 class="text-4xl font-bold tracking-tight sm:text-5xl">Explore Jharkhand's Hidden Gems</h2>
+<p class="mt-4 text-lg text-[var(--text-secondary)]">Discover the untouched beauty and vibrant culture of Jharkhand.</p>
+</div>
+<div class="mb-12">
+<div class="relative">
+<span class="material-symbols-outlined pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]"> search </span>
+<input class="w-full rounded-md border-0 bg-[var(--secondary-color)] py-3 pl-12 pr-4 text-[var(--text-primary)] placeholder:text-[var(--text-secondary)] focus:ring-2 focus:ring-inset focus:ring-[var(--primary-color)]" placeholder="Search for places, activities, or interests" type="search"/>
+</div>
+</div>
+<div class="space-y-16">
+<section>
+<h3 class="mb-6 text-2xl font-bold">Popular Destinations</h3>
+<div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-48 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3ly7rcpTE4KRP0gVVeTHUT6A1OlDkkqSl-IH2IkvsZziPyTSrTrsEhmEbt-Eaz6WGmXI4GawdwoKCwy6ksSZ1yJcau7iAbDFk4NhfJDoB-UKU2PXXz4lU1hftzQBU_tYTA4Nltg8BBRQuuElEF598BPJhdoGlHaHribBA2H87YbR03gVK-K5MAimnR9lTNeyQIBMujKhLORb5mQePfyiVOUHC5vrUsdsT4vhRYkt85gT4e9AU9hAjtcFzdFXQdZBGpHe_je76q220");'></div>
+</div>
+<div>
+<h4 class="text-lg font-semibold">Ranchi</h4>
+<p class="text-sm text-[var(--text-secondary)]">The capital city with scenic waterfalls and hills.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-48 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVdWjKaFjEwYJA8RpKaP2AcAxhx9u5QW7MpUZ_TSRPGWz3PBmIzvcX7ZQbLfwhlK1YT1GTOScvylYCUbz4htzsP-IPg-mScMzCM9tXgELRj2TPdMpTXMhq2NWncTQLIumhTnVnlqkLuPlmigJ4A-aSeopnAVbM9Lp0X-siL1C4OEGN3yDhqVOFAmmLL7g1hVsYe0MN4TRja2U4uqfD1_DqRH_fgIXbb6141fsUbJVZc7pUEwyZvTLboqpIJLwzC_kWR6XXqGc2PdjM");'></div>
+</div>
+<div>
+<h4 class="text-lg font-semibold">Jamshedpur</h4>
+<p class="text-sm text-[var(--text-secondary)]">Industrial hub with beautiful parks and lakes.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-48 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCF-r3bzg2LIw9uEKuILFsXvosFOliMWTdgesjp_19qm9vND5OknaN2v9BHDKJOhy1OFwnMkg6AlbtdG1oHoIYm2LbW-5CTwuMzVfp21T7i311fbM-AKjVm_4euBgQJ2EKdZA24sF4a85eP_jub6ORbKEK21H_3m-cqnCFtnTFy3WxRRGpkzs9z4HOWIOtLIXErkQydg2VByUcZ8rFzPw9HnQFYe6gmNo6eBVvgBJIhcahqciUbcvjKPOM-cThNn6EZb6u4z03eZHv0");'></div>
+</div>
+<div>
+<h4 class="text-lg font-semibold">Netarhat</h4>
+<p class="text-sm text-[var(--text-secondary)]">Known as the 'Queen of Chotanagpur' for its natural beauty.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-48 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAfP6A5fqaDZNMzC1RUnccoqErb9WjUXt0nnlaWMErUfzUlma5rmtQq5eXAY5LMAMaXUuyIr8seCkPfLR7NMotNQ-TXQOdeCNfMqYbr2FkUGIGVsyPZ-nH4uFd2Xu8Cf4DA9YAQt47y59iwDb2tZzuWSJJY0MPWe_O1njAhIRlAlxCRS8z4k_acPDe5owmWdz-tOApHXmbWcY-DzgtAL6U78cJje2OrOtpLbtFKtYm_NthIOqq4PJ3O8vtKg7gsK6M3by_hF7xPaDL4");'></div>
+</div>
+<div>
+<h4 class="text-lg font-semibold">Deoghar</h4>
+<p class="text-sm text-[var(--text-secondary)]">Famous for the Baidyanath Temple, a major pilgrimage site.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-48 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD1pC-KB-SoOyPu9-4FsfaKUusmn-mwsHXvEQ8dWHIgy-aX-fKFP8VKPr7_0xISx72qUX1q4nfr92JZuvq-zRQzccs9HY1UwuDdSJeiGU1Wkyj8QfM5MyCc_XJyZO6bEPpFLIWrk_-twf55WJwVQC7rZVh0WNvYS2lHGenn38JpXaPEIfqR9Bd0xB5obx1AH7_Su1nDcAuiQEUMZlZgdIac5Owc5cVldZe8xtWgKS1m0fM3MtVm0EJdHzqIn4QYTJI2Wx2ZKJBbvqZw");'></div>
+</div>
+<div>
+<h4 class="text-lg font-semibold">Hazaribagh</h4>
+<p class="text-sm text-[var(--text-secondary)]">Home to the Hazaribagh National Park, rich in wildlife.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-48 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBPsJpXMOuWGt63DqZw6ZJ_QCeP0qZ2ZqpnczgACUyFKDGLfFlLk_ecJ_H8RQNzqI-aSIC5s_sS28DII577RfIEyFzyrBbgLcE2uBu_HfLQDDtGJiaCMsGIv1ljCtrCks7hbztU6UxggaaAXA9Y_XClLDquwGLDTfk5_VOd5cPnjG-MSHSWxBZWk9rp8fP5R7GD-fa-LHvRyK8ZBX2EXEgrrmsi5qOp9nwZ4xOf51EbdZYsZRn6YkIeiTZKF0JAH7EalUevPYsPe4Zb");'></div>
+</div>
+<div>
+<h4 class="text-lg font-semibold">Bokaro</h4>
+<p class="text-sm text-[var(--text-secondary)]">A planned city with steel plants and serene landscapes.</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h3 class="mb-6 text-2xl font-bold">Adventure Activities</h3>
+<div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-40 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDdfT2RD_6PRQiw2sT2cDgWIgFNwUm1mkWHw8x9nkpio9Z8OBT6rN5zBMKDnJ8zlGe8bWQmZjLbvOoUWgIc4BFh5NjJK6r9U5SzWMmxPCpNtAsVUBtW2RJ26LQzTqS-LLtJPASOdyPh-N56vAWCdnzZhU1DeQMwT30rx3VoOH6mSLgR8UaPcRDUhMEVFALxymGVy-jVxk9F6ULVAjxlGVDlmHMbocEiZymtyASs07OEtuUiQ6lQv7IFyGJ2Q7-y9Onytqtldh2SWfh-");'></div>
+</div>
+<div>
+<h4 class="font-semibold">Trekking</h4>
+<p class="text-sm text-[var(--text-secondary)]">Explore the rugged terrains and scenic trails.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-40 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYOjzD2MpBYYJF7i5FOmg1780yBAqMaNGo4PRFYk8KKUoedEYrW1-9e6f6nDfkVJUnufaz-6PhN20avon3eVcsshS38lBVv5seJHdlu6ga6u59FlepOOT6hEL5vjgWRmENoy0Gvn8xT54gEgNOshDJHT8Vw8pgtjc6qB5ieeHvgD9sZTEdrpjCFjPiG8F8iZYV5HMOBhbhXTNdbfWnKflHGJQH1RiMUS12113_RNncNgBRqXTBb4Eb3xoXT7ZEyG4SedgBz5k0yKG_");'></div>
+</div>
+<div>
+<h4 class="font-semibold">Rock Climbing</h4>
+<p class="text-sm text-[var(--text-secondary)]">Challenge yourself with rock climbing in diverse landscapes.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-40 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAD-b1fBCod139SciE5V0qeUjovdr9ckZj44ZdpO2wjCN8GaqGPB6GqGrMBGfp4zptrcbLEkNxwzkTqLn_iZBMHugizNzqCxBWvcnkW3h4TGXlahVQ2wQQ6wX78zCNtud0nZYqQ33iEm0ExXv-WtPhsvyPE_1d5UWN_G63TeJB8Ke0dVWbWHrKC0KTk7WnPUvq9SAvZ7h40VA4Ulk4eyEMKS-xU9ll8LUs6yraM6_4eldWSm0Ck9eGmtq0ebPAPYEZ8h8dqunuwJxI_");'></div>
+</div>
+<div>
+<h4 class="font-semibold">Water Sports</h4>
+<p class="text-sm text-[var(--text-secondary)]">Enjoy boating, rafting, and other water activities.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-40 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkrDADYb3R_zURyHoMWOMwmbm-yrpk6aRwuWb2v9fSBjXhxfST_COLnjbMQwGhTAXy8vuro4PMOyTl8tsyg_ZVcpf0MkPE7dqV6HI-PfG1lf_jG2-3z4T4CtvHUcM9RtpJgBODQTXrA2D_LXG1CnXtPlMPn10EgiaP_xCfcfOn_IwB2f3AFDBa8djjox6HS6ibHDqLJHyfsCR9kq9nklwbKguWB7r18DkxyFpWAby87BCht45Xjj9LMcbNRK55i3CsHGWQutxUHSZz");'></div>
+</div>
+<div>
+<h4 class="font-semibold">Wildlife Safari</h4>
+<p class="text-sm text-[var(--text-secondary)]">Discover the rich biodiversity in national parks.</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h3 class="mb-6 text-2xl font-bold">Cultural Experiences</h3>
+<div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-40 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkfyJIkScnichDVt0Q8HSdSqAKEkPqeN3IWV6lHzCsUbF0MHtvkIp72WqiMuAxja46tw_eB_DtWrKLOPJtBWeVSBc83B8UD0jevGgnq-T_OAbj8pYh-g_soL7UU1Mf0F-4xl7whw4JB4ZiPcSrEXVb9pnNK1MyFRLxKEAO2zSntRGmK3EHUcXM7ufMEkKDs4DeXpYkIjzAVauSmC2WzZzE1B4FrS7MfCMiCw-pwIEEEdI2VVXYfJoZmIQdeeqqiBSgNM8Z7HIVKVQ6");'></div>
+</div>
+<div>
+<h4 class="font-semibold">Tribal Villages</h4>
+<p class="text-sm text-[var(--text-secondary)]">Experience their unique culture and lifestyle.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-40 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkIdHhk2Y13AohLwMA7D8RbRYdrjbTPxr5_Wz6B0Zelb3GSkjWvHKM6lHrShhrlYANfXbL1fS6w4ZToGoU532ieaMgO7jnP9grLj9NrAMJLtKRh-suXmfxD9WutNIKMwxDgZEC1A0OAKUlXbnAm4dunYyVRTx44C3za0F53dJlhsvwz61HJ24dDaxaJD4THH_nt1BtZNOKnNVZId1OZIeuGOLK7EUEUidUMdQHh50xvPnWF7NV7XV-CxAD9YzcUs8gU4NKqNzO8RlY");'></div>
+</div>
+<div>
+<h4 class="font-semibold">Local Festivals</h4>
+<p class="text-sm text-[var(--text-secondary)]">Participate in vibrant local festivals and celebrations.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-40 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDAAxXx-ExOJHQEh4yeR1bJfchxm5h3u_6RQhH2FJfcRiprS5vxWE6yZsB4ROkuzPRiPtEbus2TVmt-TrPyda3lZ-lKvbYPq0mzbLKqsRp5yCDhlJaE2DAuH6KPFhLmESRXZV919AK9Ax43cbLJZG8D--nek6TFV4o0Nn2H8N6lvFSfW3vc1QGaqQrkqCnLmG7Jys5VcNYoVbfu9hT1zozPlEJkHGgSMVQNgLgVywh95bCFD-mXPrxiJUlh3sZjKI-wwn4S2MS7NGNW");'></div>
+</div>
+<div>
+<h4 class="font-semibold">Handicrafts</h4>
+<p class="text-sm text-[var(--text-secondary)]">Explore local handicrafts and buy souvenirs.</p>
+</div>
+</div>
+<div class="group flex cursor-pointer flex-col gap-4">
+<div class="overflow-hidden rounded-md">
+<div class="h-40 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPh5zN1k-0nzlYMzpUyQUDRBS4ZwO4TTKibsKwP82INv25UP_b_5ewRInGoxqbS4opi1cV8j3CyAMceG5TcLc6unx5mVJHBPs_ILQi8cBgzjjsSC6jihyz3MW2KXrq52fywCIN_5okRtqJSEyLDHYcGlRNym1o-5X5SKch4wbCrwpI97BE5Cn6DcKIib6QvqNBZAIYKnkpNAczdfXbO6toj6hx5bnyZZe4zNpDT0nupBRZlipdk7b6i-GKR-cy5ppi_3NrJt9MfRwc");'></div>
+</div>
+<div>
+<h4 class="font-semibold">Traditional Cuisine</h4>
+<p class="text-sm text-[var(--text-secondary)]">Savor the flavors of traditional Jharkhandi cuisine.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

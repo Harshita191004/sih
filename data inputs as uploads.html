@@ -1,0 +1,95 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+</head>
+<body class="bg-black">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden" style='font-family: "Public Sans", "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-700 bg-black px-10 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 text-[#1173d4]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Jharkhand Tourism</h2>
+</div>
+<div class="flex flex-1 justify-end gap-2">
+<nav class="flex items-center gap-2">
+<a class="text-gray-400 hover:text-white text-sm font-medium leading-normal px-3 py-2 rounded-md" href="#">Dashboard</a>
+<a class="text-white bg-gray-800 text-sm font-medium leading-normal px-3 py-2 rounded-md" href="#">Data Management</a>
+<a class="text-gray-400 hover:text-white text-sm font-medium leading-normal px-3 py-2 rounded-md" href="#">Visitor Data</a>
+<a class="text-gray-400 hover:text-white text-sm font-medium leading-normal px-3 py-2 rounded-md" href="#">Revenue</a>
+<a class="text-gray-400 hover:text-white text-sm font-medium leading-normal px-3 py-2 rounded-md" href="#">Job Creation</a>
+<a class="text-gray-400 hover:text-white text-sm font-medium leading-normal px-3 py-2 rounded-md" href="#">Booking System</a>
+</nav>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ml-6" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAqPUwMzd6qAK2wumt_1H8TihLo7E7fajDlyJCKOxc1Vy0xzpapWW2JUw7sFx6I42dCWgKCq_toN13Wlrrmb_Z7PY7y1Y0An_iX3iNMo4cQo6f5tj_9-1joSBJWGp9fRBQJhzvdR7VyqHELVcYj9Azmj4yz3AvC5Zq4uvH013diGx2coKJLIrUPcFf5NR5txssNuuPKbLraZ1fp7tZK0lfc-eo0bWg02AdAMkv0Oy0MlbrK8DOffblme-w0Af2i0NmYAtuMMS1aHnr");'></div>
+</div>
+</header>
+<main class="flex-1 px-10 py-8">
+<div class="layout-content-container flex flex-col max-w-5xl mx-auto">
+<div class="flex justify-between items-center pb-6">
+<h1 class="text-white text-3xl font-bold leading-tight">Data Management</h1>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2 bg-gray-900 p-6 rounded-lg border border-gray-700 shadow-sm">
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em] mb-6">Manual Data Input</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<label class="flex flex-col">
+<p class="text-gray-300 text-sm font-medium leading-normal pb-2">Visitor Numbers</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-0 focus:ring-2 focus:ring-[#1173d4] border border-gray-600 bg-gray-800 h-11 placeholder:text-gray-500 p-3 text-sm font-normal leading-normal" placeholder="e.g., 12500" type="number"/>
+</label>
+<label class="flex flex-col">
+<p class="text-gray-300 text-sm font-medium leading-normal pb-2">Revenue (in ₹)</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-0 focus:ring-2 focus:ring-[#1173d4] border border-gray-600 bg-gray-800 h-11 placeholder:text-gray-500 p-3 text-sm font-normal leading-normal" placeholder="e.g., 500000" type="number"/>
+</label>
+<label class="flex flex-col">
+<p class="text-gray-300 text-sm font-medium leading-normal pb-2">Local Body Changes</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-0 focus:ring-2 focus:ring-[#1173d4] border border-gray-600 bg-gray-800 h-11 placeholder:text-gray-500 p-3 text-sm font-normal leading-normal" placeholder="Describe changes"/>
+</label>
+<label class="flex flex-col">
+<p class="text-gray-300 text-sm font-medium leading-normal pb-2">Job Creation</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-0 focus:ring-2 focus:ring-[#1173d4] border border-gray-600 bg-gray-800 h-11 placeholder:text-gray-500 p-3 text-sm font-normal leading-normal" placeholder="e.g., 150" type="number"/>
+</label>
+</div>
+<div class="flex justify-end pt-2">
+<button class="flex items-center justify-center gap-2 min-w-[84px] cursor-pointer overflow-hidden rounded-md h-10 px-5 bg-[#1173d4] text-white text-sm font-bold leading-normal tracking-wide shadow-sm hover:bg-[#0f63b6] transition-colors">
+<span class="material-symbols-outlined"> send </span>
+<span class="truncate">Submit Data</span>
+</button>
+</div>
+</form>
+</div>
+<div class="space-y-8">
+<div class="bg-gray-900 p-6 rounded-lg border border-gray-700 shadow-sm">
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em] mb-4">CSV Upload</h2>
+<div class="flex flex-col items-center gap-4 rounded-md border-2 border-dashed border-gray-600 px-6 py-10 text-center">
+<span class="material-symbols-outlined text-4xl text-gray-500"> upload_file </span>
+<p class="text-gray-400 text-sm font-medium">Drag and drop CSV file here</p>
+<p class="text-gray-500 text-xs">or</p>
+<button class="flex items-center justify-center gap-2 min-w-[84px] cursor-pointer overflow-hidden rounded-md h-9 px-4 bg-gray-700 text-white text-sm font-bold leading-normal tracking-wide hover:bg-gray-600 transition-colors">
+<span class="truncate">Browse Files</span>
+</button>
+</div>
+</div>
+<div class="bg-gray-900 p-6 rounded-lg border border-gray-700 shadow-sm">
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em] mb-4">System Integration</h2>
+<p class="text-gray-400 text-sm leading-relaxed pb-4">Connect directly to booking and payment systems to automatically sync data.</p>
+<button class="flex w-full items-center justify-center gap-2 min-w-[84px] cursor-pointer overflow-hidden rounded-md h-10 px-4 bg-gray-200 text-black text-sm font-bold leading-normal tracking-wide shadow-sm hover:bg-gray-300 transition-colors">
+<span class="material-symbols-outlined"> sync </span>
+<span class="truncate">Connect to Booking System</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,77 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Space+Grotesk%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #1173d4;
+      }
+    </style>
+</head>
+<body class="bg-gray-900">
+<div class="relative flex size-full min-h-screen flex-col bg-[#111418] dark group/design-root overflow-x-hidden" style="--select-button-svg: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(157,171,185)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48,48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e'); font-family: &quot;Space Grotesk&quot;, &quot;Noto Sans&quot;, sans-serif;">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#283039] px-10 py-4">
+<div class="flex items-center gap-4 text-white">
+<img alt="Jharkhand Tourism Logo" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzVQ8iMOeyrMssO8ihEgIpixq40elNqdP8Qa0LU3m4tPXxEvgcDA4coa53rk4uWb7mEq1S4oLWyyhuXHRJPgNu5u75fXwcrNdKEOmTGLb0tiyLQAw_BBFjmqZn-reKKUMiOGpsUilXV33iSD4z5CzMqCMkBAJRHBsvawJMgjTRpwNFvMLUjg66A1mmMjYZmFYYkIUBqOJJj0Vf9J6GLtQThLKsOvKNZyslAxiU-bQ4RUMuhJY0uEjSS91OIJPf7zBiu32fQIJoub7R"/>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Jharkhand Tourism</h2>
+</div>
+<nav class="flex flex-1 justify-center">
+<div class="flex items-center gap-8">
+<a class="text-gray-300 hover:text-white text-base font-medium leading-normal transition-colors" href="#">Home</a>
+<a class="text-gray-300 hover:text-white text-base font-medium leading-normal transition-colors" href="#">Explore</a>
+<a class="text-white text-base font-bold leading-normal relative" href="#">
+                Plan Your Trip
+                <span class="absolute bottom-[-8px] left-0 w-full h-0.5 bg-[var(--primary-color)]"></span>
+</a>
+<a class="text-gray-300 hover:text-white text-base font-medium leading-normal transition-colors" href="#">Experiences</a>
+<a class="text-gray-300 hover:text-white text-base font-medium leading-normal transition-colors" href="#">About Us</a>
+</div>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 hover:bg-[#283039] text-gray-300 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-2xl">
+                language
+              </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4F_UBW8UeOzd6g9ghbOfxDl_8X9HuTZfMV3zSXCuw_ee9i3LBXBMB9YS-wjD5GbyRQXadLiKJGy-gQgEj3VwrLr0WtbiWpmqF_iw2U3VDicaEBuKrIaAhRNekDKLpCjhlMsgvPbTXqeHieW8iA2o5fveYPzm9QRzey3Pl3v4J0bQVs_DNXCGIxkcD1m0qlQ8Lu9TaP076m7tOi6NQis2583bmEcLKOWR9Do67ljp3OvsOZTFbSj3K5Blyu3-xBTzkxQ1N1bAe6wTI");'></div>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center justify-center py-20 px-4">
+<div class="w-full max-w-lg text-center">
+<h1 class="text-5xl font-bold text-white mb-4">Plan Your Perfect Trip</h1>
+<p class="text-lg text-gray-400 mb-12">Let's create an unforgettable journey through the heart of Jharkhand.</p>
+<div class="bg-[#1a1e24] p-8 rounded-2xl shadow-2xl">
+<div class="space-y-6">
+<div>
+<label class="block text-left text-sm font-medium text-gray-300 mb-2" for="trip-type">Trip Type</label>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-0 focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#111418] h-14 bg-[image:--select-button-svg] placeholder:text-[#9dabb9] p-4 text-base font-normal leading-normal" id="trip-type">
+<option disabled="" selected="">Select how you're travelling</option>
+<option value="solo">Solo</option>
+<option value="couple">Couple</option>
+<option value="family">Family</option>
+<option value="group">Group</option>
+</select>
+</div>
+<div>
+<label class="block text-left text-sm font-medium text-gray-300 mb-2" for="budget">Budget (in ₹)</label>
+<div class="relative">
+<span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4 text-gray-400">₹</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-0 focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#111418] h-14 placeholder:text-[#9dabb9] pl-10 p-4 text-base font-normal leading-normal" id="budget" placeholder="Enter your estimated budget" type="number" value=""/>
+</div>
+</div>
+<button class="w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-md h-12 px-4 bg-[var(--primary-color)] hover:bg-[#0d5ca9] transition-colors text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Estimate Cost</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

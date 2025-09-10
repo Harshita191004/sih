@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Hotel Listings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Hotel Listings</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#listings">Hotel Listings</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We provide a comprehensive list of hotels to help you find the perfect stay for your needs.</p>
+    </section>
+
+    <section id="listings">
+        <h2>Hotel Listings</h2>
+        <!-- Content from hotel listings.html will be included here -->
+        <div>
+            <!-- Assuming the content from hotel listings.html is copied here -->
+            <!-- Example content structure -->
+            <article>
+                <h3>Hotel Name 1</h3>
+                <p>Description of Hotel 1.</p>
+                <img src="hotel1.jpg" alt="Hotel 1 Image">
+                <p><a href="booking-link-1">Book Now</a></p>
+            </article>
+            <article>
+                <h3>Hotel Name 2</h3>
+                <p>Description of Hotel 2.</p>
+                <img src="hotel2.jpg" alt="Hotel 2 Image">
+                <p><a href="booking-link-2">Book Now</a></p>
+            </article>
+            <!-- More hotel listings can be added here -->
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>If you have any questions, feel free to reach out!</p>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Hotel Listings. All rights reserved.</p>
+    </footer>
+</body>
+</html>

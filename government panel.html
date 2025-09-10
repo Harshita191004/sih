@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Jharkhand Tourism Dashboard</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #1173d4;
+      }
+    </style>
+</head>
+<body class="bg-gray-900 text-white" style='font-family: "Public Sans", "Noto Sans", sans-serif;'>
+<div class="flex min-h-screen">
+<aside class="w-64 bg-gray-800 p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-8">
+<img class="h-8 w-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_iFb-qEiWMFToNNyc85oUKZftnbFqJ9NHn0JX3TeMexP1sk-HdGQYPscEcg4qcJkF5cAP9ewjxTzovEGNQnbZUSHKEovrSNU9X_cjEiZk0nLsYkB-kf1k9MtnIcebOEtvLiHEHV9Jv-a5MMDaHnoA_g7_GMxkbuRslYDTDSo77GFOB3TKS7q4OMCxobOez60P3Ja82tLacPRQoX6AdmM8gQOBCDSA1LOKzTxs3raZl7LI9OY9yBJQyGANqp7POXL47M6ug_DvKAr2"/>
+<h1 class="text-xl font-bold">Jharkhand Tourism</h1>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-md bg-[var(--primary-color)] text-white" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-md hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-medium">Visitors</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-md hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">paid</span>
+<span class="font-medium">Revenue</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-md hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">location_city</span>
+<span class="font-medium">Local Bodies</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-md hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="font-medium">Jobs</span>
+</a>
+</nav>
+</div>
+<div>
+<a class="flex items-center gap-3 px-4 py-3 rounded-md hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-medium">Settings</span>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-8">
+<div class="flex justify-between items-center mb-8">
+<h1 class="text-3xl font-bold">Dashboard</h1>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-4 py-2 bg-gray-700 rounded-md hover:bg-gray-600">
+<span class="material-symbols-outlined">upload_file</span>
+              Manual Upload
+            </button>
+<button class="flex items-center gap-2 px-4 py-2 bg-[var(--primary-color)] text-white rounded-md hover:bg-blue-600">
+<span class="material-symbols-outlined">csv</span>
+              CSV Upload
+            </button>
+</div>
+</div>
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+<div class="bg-gray-800 p-6 rounded-md">
+<h3 class="text-gray-400 mb-2">Daily Visitors</h3>
+<p class="text-3xl font-bold">1,234</p>
+</div>
+<div class="bg-gray-800 p-6 rounded-md">
+<h3 class="text-gray-400 mb-2">Weekly Visitors</h3>
+<p class="text-3xl font-bold">8,765</p>
+</div>
+<div class="bg-gray-800 p-6 rounded-md">
+<h3 class="text-gray-400 mb-2">Monthly Visitors</h3>
+<p class="text-3xl font-bold">34,567</p>
+</div>
+<div class="bg-gray-800 p-6 rounded-md">
+<h3 class="text-gray-400 mb-2">Revenue Generated</h3>
+<p class="text-3xl font-bold">$123,456</p>
+</div>
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+<div class="bg-gray-800 p-6 rounded-md">
+<h3 class="text-lg font-semibold mb-4">Visitor Forecast</h3>
+<div class="flex items-baseline gap-2 mb-2">
+<p class="text-4xl font-bold">+15%</p>
+<span class="text-green-400 flex items-center gap-1">
+<span class="material-symbols-outlined">trending_up</span>
+                This Month
+              </span>
+</div>
+<div class="h-48">
+<svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 472 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="var(--primary-color)" stroke-linecap="round" stroke-width="3"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H0V109Z" fill="url(#paint0_linear)"></path>
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="var(--primary-color)" stop-opacity="0.3"></stop>
+<stop offset="1" stop-color="var(--primary-color)" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+</svg>
+</div>
+</div>
+<div class="bg-gray-800 p-6 rounded-md">
+<h3 class="text-lg font-semibold mb-4">Revenue Forecast</h3>
+<div class="flex items-baseline gap-2 mb-2">
+<p class="text-4xl font-bold">+12%</p>
+<span class="text-green-400 flex items-center gap-1">
+<span class="material-symbols-outlined">trending_up</span>
+                This Month
+              </span>
+</div>
+<div class="h-48">
+<svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 472 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="var(--primary-color)" stroke-linecap="round" stroke-width="3"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H0V109Z" fill="url(#paint0_linear)"></path>
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="var(--primary-color)" stop-opacity="0.3"></stop>
+<stop offset="1" stop-color="var(--primary-color)" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+</svg>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-gray-800 p-6 rounded-md lg:col-span-1">
+<h3 class="text-lg font-semibold mb-4">Local Bodies &amp; Jobs</h3>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-center">
+<span class="text-gray-400">Local Bodies Added</span>
+<span class="font-bold text-xl">5</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-gray-400">New Jobs Created</span>
+<span class="font-bold text-xl">200</span>
+</div>
+</div>
+</div>
+<div class="bg-gray-800 rounded-md lg:col-span-2 overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBucZsN5tHsQzzinSM3ycEyw8rmBv9IgjmkO9_Wf0szKGLa1N3hHTTmSRBOLgtX_5KpRF5voeg8FGapv2B1V6b04uinOxilHZTrODvaTSq4k6MsdXQltjIB_0f7rR_jHw1lWM-gjAkhRshGjXirUXp4HDqc4tfbXBHsP8eJlrOhg1vP99oLFkkxGoGIWEBkHlkK_S74jCneE9RX57gCDCzpb89RncbOtudtlh-iaz8W8HU1lCCHYFsmi7o7e40bGSAW2SQYR43LlqTZ"/>
+</div>
+</section>
+</main>
+</div>
+
+</body></html>

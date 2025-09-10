@@ -1,0 +1,99 @@
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Epilogue%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #1173d4;
+      }
+    </style>
+</head>
+<body class="bg-[#111418] text-white" style='font-family: Epilogue, "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col dark group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#283039] px-10 py-3">
+<div class="flex items-center gap-4">
+<svg class="text-[var(--primary-color)]" fill="none" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 23C18.0751 23 23 18.0751 23 12C23 5.92487 18.0751 1 12 1C5.92487 1 1 5.92487 1 12C1 18.0751 5.92487 23 12 23Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M12 23C15.3137 23 18 18.0751 18 12C18 5.92487 15.3137 1 12 1C8.68629 1 6 5.92487 6 12C6 18.0751 8.68629 23 12 23Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M1 12H23" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<h2 class="text-lg font-bold">Jharkhand Tourism</h2>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-sm font-medium hover:text-[var(--primary-color)] transition-colors" href="#">Home</a>
+<a class="text-sm font-medium hover:text-[var(--primary-color)] transition-colors" href="#">Explore</a>
+<a class="text-sm font-medium hover:text-[var(--primary-color)] transition-colors" href="#">Plan Your Trip</a>
+<a class="text-sm font-medium hover:text-[var(--primary-color)] transition-colors" href="#">Experiences</a>
+<button class="flex items-center justify-center rounded-md p-2 hover:bg-[#283039] transition-colors">
+<span class="material-symbols-outlined text-white"> language </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBobTSL7jByhKFEy0WYEth_gOSmmDyYOlGrpVn4wyF035MhY-1YLc6c_iUhSAyyONwQ_pCHp1LLDaq__Z78JZzkmZRrCIo0UqDrAsMWTOLE92XFJOPHbaXbPlq64cSTnSk-0OLuj9CYAVaCgBuILewGLn-5vCm_wnOF8IxXE5ZxojmersfcDZ5s6k3_C7x3jh4lwHVu41lYMm_wPH_q7FUwmX1qBvvCn4c8elmZZ0DdLAOLBw0rympEic0D2m22e5y5rE9C4iD32Hsj");'></div>
+</nav>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4">
+<div class="w-full max-w-3xl space-y-8">
+<div>
+<h1 class="text-3xl font-bold tracking-tight">Add a Restaurant or Food Vendor</h1>
+<p class="text-[#9dabb9] mt-2">Fill in the details below to add a new establishment to our platform.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col">
+<label class="text-base font-medium pb-2" for="name">Name of Establishment</label>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#1a2027] h-12 placeholder:text-[#9dabb9] p-3 text-base" id="name" placeholder="Enter name" value=""/>
+</div>
+<div class="flex flex-col">
+<label class="text-base font-medium pb-2" for="address">Address</label>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#1a2027] h-12 placeholder:text-[#9dabb9] p-3 text-base" id="address" placeholder="Enter address" value=""/>
+</div>
+<div class="flex flex-col">
+<label class="text-base font-medium pb-2" for="contact">Contact Number</label>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#1a2027] h-12 placeholder:text-[#9dabb9] p-3 text-base" id="contact" placeholder="Enter contact number" value=""/>
+</div>
+<div class="flex flex-col">
+<label class="text-base font-medium pb-2" for="cuisine">Cuisine Type</label>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#1a2027] h-12 placeholder:text-[#9dabb9] p-3 text-base" id="cuisine" placeholder="e.g., Indian, Continental" value=""/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="text-base font-medium pb-2" for="description">Description</label>
+<textarea class="form-textarea flex w-full resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#1a2027] min-h-32 placeholder:text-[#9dabb9] p-3 text-base" id="description" placeholder="Provide a brief description of your establishment"></textarea>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col">
+<label class="text-base font-medium pb-2" for="website">Website (Optional)</label>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#1a2027] h-12 placeholder:text-[#9dabb9] p-3 text-base" id="website" placeholder="Enter website URL" value=""/>
+</div>
+<div class="flex flex-col">
+<label class="text-base font-medium pb-2" for="email">Email (Optional)</label>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] border border-[#283039] bg-[#1a2027] h-12 placeholder:text-[#9dabb9] p-3 text-base" id="email" placeholder="Enter email address" type="email" value=""/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="text-base font-medium pb-2" for="images">Upload Images</label>
+<div class="flex flex-col items-center justify-center gap-4 rounded-md border-2 border-dashed border-[#3b4754] px-6 py-10">
+<span class="material-symbols-outlined text-4xl text-[#9dabb9]"> cloud_upload </span>
+<p class="text-lg font-bold">Drag and drop images here</p>
+<p class="text-sm text-[#9dabb9]">or click to select files</p>
+<button class="mt-2 flex items-center justify-center rounded-md h-10 px-4 bg-[#283039] text-white text-sm font-bold hover:bg-[#3b4754] transition-colors" type="button">
+<span>Browse Files</span>
+</button>
+</div>
+</div>
+<div class="flex justify-end">
+<button class="flex items-center justify-center rounded-md h-12 px-6 bg-[var(--primary-color)] text-white text-base font-bold hover:bg-opacity-90 transition-colors" type="submit">
+<span>Submit</span>
+</button>
+</div>
+</form>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
